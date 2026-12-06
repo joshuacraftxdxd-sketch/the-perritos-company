@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Perritos Company: creamos videojuegos y nuevas ideas para disfrutar en familia.">
+  <title>The Perritos Company</title>
+  <style>
+    :root{--navy:#14213d;--blue:#2563eb;--sky:#dbeafe;--cream:#fffaf0;--yellow:#ffd166;--ink:#172033;--muted:#65718a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+    header{background:rgba(255,250,240,.94);position:sticky;top:0;z-index:5;border-bottom:1px solid #eee5d5;backdrop-filter:blur(10px)}
+    nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;color:var(--navy);text-decoration:none;letter-spacing:.3px}
+    .brand span{font-size:1.5rem;margin-right:7px}
+    nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+    nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem}
+    nav a:hover{color:var(--blue)}
+    .hero{background:radial-gradient(circle at 85% 20%,#ffe6a6 0 9%,transparent 9.5%),linear-gradient(135deg,#dbeafe,#f2f7ff 55%,#fff1cc);padding:94px 22px 100px;overflow:hidden}
+    .hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-block;background:white;color:var(--blue);font-weight:800;border-radius:999px;padding:7px 13px;font-size:.82rem;letter-spacing:.7px}
+    h1{font-size:clamp(2.7rem,6vw,5.3rem);line-height:.98;letter-spacing:-3px;color:var(--navy);margin:20px 0}
+    h1 span{color:var(--blue)}
+    .hero p{font-size:1.2rem;color:#46536b;max-width:580px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:800;background:var(--blue);color:white;box-shadow:0 7px 0 #1746a0;transition:transform .15s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn.secondary{background:white;color:var(--navy);box-shadow:0 7px 0 #d7dfed}
+    .mascot{min-height:300px;display:grid;place-items:center}
+    .dog{width:min(290px,75vw);aspect-ratio:1;border-radius:42% 58% 48% 52%;background:var(--yellow);display:grid;place-items:center;font-size:150px;box-shadow:18px 20px 0 rgba(20,33,61,.1);transform:rotate(4deg);border:8px solid white}
+    section{padding:76px 22px}
+    .wrap{max-width:1050px;margin:auto}
+    .section-tag{color:var(--blue);font-weight:900;text-transform:uppercase;letter-spacing:1.4px;font-size:.8rem}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;color:var(--navy);margin:10px 0 16px;letter-spacing:-1px}
+    .lead{color:var(--muted);max-width:680px;font-size:1.08rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+    .card{background:white;border:1px solid #eee7db;border-radius:20px;padding:25px;box-shadow:0 8px 25px rgba(20,33,61,.05)}
+    .card .emoji{font-size:2.2rem}
+    .card h3{color:var(--navy);margin:12px 0 7px}
+    .card p{color:var(--muted);margin:0}
+    .blue-section{background:var(--navy);color:white}
+    .blue-section h2{color:white}.blue-section .lead{color:#d3dced}
+    .project{display:flex;gap:20px;align-items:center;background:#23365d;border:1px solid #3a4c70;border-radius:20px;padding:24px;margin-top:30px}
+    .project-icon{font-size:3rem;background:#314a79;border-radius:16px;padding:15px}
+    .project h3{margin:0 0 5px}.project p{margin:0;color:#d3dced}
+    .note{background:#fff0c2;border:1px solid #ffe09a;padding:22px;border-radius:18px;margin-top:28px;color:#604819}
+    footer{background:#0d172c;color:#d5deef;padding:28px 22px;text-align:center}
+    footer strong{color:white}
+    @media(max-width:760px){nav{align-items:flex-start;flex-direction:column}nav ul{gap:12px}.hero-inner{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.mascot{min-height:220px}.dog{font-size:115px;width:220px}.cards{grid-template-columns:1fr}.project{align-items:flex-start;flex-direction:column}.hero{padding:65px 20px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Navegación principal">
+      <a class="brand" href="#inicio"><span>🐶</span>THE PERRITOS COMPANY</a>
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#proyectos">Videojuegos</a></li>
+        <li><a href="#futuro">El futuro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">🐾 IDEAS QUE SE CONVIERTEN EN AVENTURAS</span>
+          <h1>THE PERRITOS<br><span>COMPANY</span></h1>
+          <p>¡Creamos videojuegos! Y esto es solo el comienzo. Tenemos muchas ideas y aventuras por compartir.</p>
+          <div class="actions">
+            <a class="btn" href="#proyectos">Ver videojuegos</a>
+            <a class="btn secondary" href="#nosotros">Conócenos</a>
+          </div>
+        </div>
+        <div class="mascot" aria-label="Mascota de perrito"><div class="dog">🐶</div></div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="wrap">
+        <span class="section-tag">Quiénes somos</span>
+        <h2>Una compañía llena de ideas.</h2>
+        <p class="lead">The Perritos Company es una compañía creativa que empieza creando videojuegos. Queremos construir proyectos divertidos, originales y aptos para toda la familia.</p>
+        <div class="cards">
+          <article class="card"><div class="emoji">🎮</div><h3>Creatividad</h3><p>Inventamos mundos, personajes y aventuras nuevas.</p></article>
+          <article class="card"><div class="emoji">🐾</div><h3>Para todos</h3><p>Queremos crear experiencias que puedan disfrutar en familia.</p></article>
+          <article class="card"><div class="emoji">🚀</div><h3>Grandes ideas</h3><p>Comenzamos paso a paso y soñamos en grande.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="blue-section" id="proyectos">
+      <div class="wrap">
+        <span class="section-tag">Nuestros proyectos</span>
+        <h2>¡Empiezan las aventuras!</h2>
+        <p class="lead">Estos son algunos de los mundos que estamos creando.</p>
+        <article class="project">
+          <div class="project-icon">🌊</div>
+          <div><h3>Profundidades del Mar</h3><p>Un videojuego de aventura bajo el océano. ¡Explora sus misterios!</p></div>
+        </article>
+        <article class="project">
+          <div class="project-icon">🏝️</div>
+          <div><h3>Sobrevivir a la Isla Abandonada</h3><p>Una aventura de supervivencia en una isla llena de desafíos.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="futuro">
+      <div class="wrap">
+        <span class="section-tag">Lo que viene</span>
+        <h2>Esto recién comienza.</h2>
+        <p class="lead">Nuestra primera misión es crear videojuegos. Más adelante, The Perritos Company podrá explorar nuevas ideas y proyectos.</p>
+        <div class="note"><strong>🐶 Nuestra frase:</strong><br>¡Creamos videojuegos! Hoy empieza una gran aventura.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>🐶 THE PERRITOS COMPANY</strong><br>
+    ¡Creamos videojuegos!<br>
+    <small>Un proyecto creativo en construcción.</small>
+  </footer>
+</body>
+</html>
